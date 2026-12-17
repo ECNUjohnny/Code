@@ -1,11 +1,10 @@
-\documentclass[a4paper]{article}
-\usepackage{ctex} % 引入 ctex 宏包以支持中文
+\documentclass[a4paper, 11pt]{article}
+\usepackage{ctex}
 \usepackage{fullpage}
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage{textcomp}
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
 \textheight=10in
 \pagestyle{empty}
 \raggedright
@@ -69,82 +68,83 @@
 \begin{document}
 \vspace*{-40pt}
 
-%==== Profile ====%
+%==== Profile ====%%
 \vspace*{-10pt}
 \begin{center}
-	{\Huge \scshape {周君岩 (Zhou Junyan)}}\\
-	中国，上海，华东师范大学 $\cdot$ a936493853@outlook.com $\cdot$ (+86) 18900670760 $\cdot$ ECNUjohnny.github.io\\
+    {\Huge \scshape {周君岩 (Junyan Zhou)}}\\
+    中国上海 $\cdot$ \href{mailto:a936493853@outlook.com}{a936493853@outlook.com} $\cdot$ (+86) 18900670760 $\cdot$ \url{https://ECNUjohnny.github.io}\\
 \end{center}
 
-%==== Education ====%
+%==== Education ====%%
 \header{教育背景}
-\textbf{华东师范大学}\hfill 中国，上海\\
-计算机科学 本科 \textit{GPA: 3.82 (当前)} \hfill 2024年9月 - 2028年6月 (预计)\\
+\textbf{华东师范大学}\hfill 中国上海\\
+计算机科学与技术 理学学士 \textit{GPA: 3.81（当前）} \hfill 2024年9月 -- 2028年6月（预计）\\
 \vspace{3mm}
 
 \header{专业技能}
 \begin{tabular}{ l l }
-	编程语言: & C++, Python, HTML, HLSL, JavaScript, Unity Shader Language \\
-	开发工具: & Git, LaTeX, PyTorch \\
-	游戏引擎与3D软件: & OpenGL, Unity, Unreal, Blender \\
-    前端开发: & React, npm, JSX, HTML5, jQuery \\
+    编程语言： & C++, Python, HTML, HLSL, JavaScript, C\#, Unity ShaderLab \\
+    开发工具： & Git, LaTeX, PyTorch \\
+    图形与 3D 工具： & OpenGL, Unity, Unreal Engine, Blender \\
+    前端开发： & React, npm, JSX, HTML5, jQuery \\
 \end{tabular}
 \vspace{3mm}
 
 \header{个人简介}
-华东师范大学计算机科学与技术专业大三学生。有Blender, Unity等3D软件的使用经验, 掌握深度学习, 计算机图形学等相关知识, 个人项目可以至个人github主页: https://github.com/ECNUjohnny 前往观摩 \\
+华东师范大学计算机科学与技术专业本科生，具备 Blender、Unity 等 3D 工具使用经验，掌握深度学习与计算机图形学相关知识。更多个人项目请见 GitHub：\url{https://github.com/ECNUjohnny}。\\
 \vspace*{3mm}
 
 \header{项目经历}
-{\textbf{个人游戏项目}} {\sl Unity, Blender, CSharp} \\
-个人游戏项目, 受荒野大镖客2启发而尝试使用 unity 制作的3D游戏, 已经有了较为完整的系统架构和元素 \\ 
-github项目地址: https://github.com/ECNUjohnny/Game-Project \\
+{\textbf{个人游戏项目}} {\sl Unity, Blender, C\#} \\
+受《荒野大镖客：救赎 2》启发、基于 Unity 开发的 3D 游戏项目，已具备较为完整的系统架构与多样化的玩法元素。 \\
+GitHub：\url{https://github.com/ECNUjohnny/Game-Project}\\
 \vspace*{3mm}
 
-{\textbf{Text-to-Fluid：基于大型语言模型的流体模拟语义创作}} {\sl Unity, Unity Shader Language, C++} \\
-本项目旨在利用LLM分析用户输入的情感，并通过调整一个unity引擎中渲染的sph流体的属性如颜色等, 具象化的表达这种情感 \\ 中实现了一个卡通风格的 SPH 流体渲染器，并集成 LLM，根据用户的自然语言输入动态映射渲染函数与参数。\\
+{\textbf{Text-to-Fluid：基于大语言模型的流体模拟语义创作}} {\sl Unity, Unity Shader Language, C++} \\
+微调大语言模型以分析用户输入的情感，并通过调整 Unity 中渲染的 SPH 流体属性（如颜色）将其视觉化呈现；实现了一套卡通风格的 SPH 流体着色器。 \\
 \vspace*{3mm}
 
-{\textbf{基于文本描述的风格化地形生成}} {\sl Python, PyTorch, CDSE API} \\
-基于变分自编码器（VAE）和UNet的生成式模型，用于生成风格化的高度图和相应的彩色纹理。集成哥白尼数据空间生态系统（CDSE）API，实现了全球地形数据的自动化获取与处理。\\
-github地址: https://github.com/ECNUjohnny/llm-style-terrain-joint \\
+{\textbf{文本驱动的风格化地形生成}} {\sl Python, PyTorch, CDSE API} \\
+在自建数据集上使用潜在扩散模型（LDM，UNet/DiT）生成风格化高度图及对应的彩色纹理，并利用计算机视觉模型 SAM 重建高分辨率纹理。 \\
+GitHub：\url{https://github.com/ECNUjohnny/llm-style-terrain-joint}\\
 \vspace*{3mm}
 
-{\textbf{医疗机构数据可视化}} {\sl React, JavaScript, JSX} \\
-数据可视化课程的课程设计, 使用react框架编写了一个web端应用, 可视化医疗机构的分布并提供额外功能, 如热力图, 行政区划统计直方图, 最短路搜索等 \\
-github地址: https://github.com/ECNUjohnny/hospital-dataviz
-\vspace*{3mm}
-
-{\textbf{tiny renderer}} {\sl c++} \\
-tiny renderer github项目, fork了原仓库并尝试根据作者官方教程实现了自己的版本. 包含光栅化器, 线性代数库等基础元素的底层c++实现 \\
-github地址: https://github.com/ECNUjohnny/tinyrenderer/tree/My-branch 
+{\textbf{斯坦福 CS336 课程项目}} {\sl Python, PyTorch} \\
+按照课程指导完成实现、优化与分析，在“Tiny-Story”数据集上训练了一个小型（tiny）语言模型。 \\
+GitHub：\url{https://github.com/ECNUjohnny/My-Transformer}\\
 \vspace*{3mm}
 
 \header{科研经历}
-{\textbf{Text-to-Fluid: Semantic Authoring of Fluid Simulation via Large Language Models}} {\sl 计算机辅助设计与计算机图形学国际会议 (CAD/Graphics)} \\
-Xubin Du, Juanjie Luo, Changbo Wang, Chenhui Li, Junyan Zhou, Nan Xiang
+{\textbf{Text-to-Fluid: Semantic Authoring of Fluid Simulation via Large Language Models}} {\sl 计算机辅助设计与计算机图形学国际会议（CAD/Graphics）} \\
+Xubin Du, Juanjie Luo, Changbo Wang, Chenhui Li, Junyan Zhou, Nan Xiang\\
 \vspace*{3mm}
 
-{\textbf{Text-Driven Joint Generation of Terrain Geometry and Texture in a Shared Latent Space}} {\sl IEEE VR (在投)} \\
-Junyan Zhou, Yunze Han, Haizhou Zhu, Chenhui Li
+{\textbf{Text-Driven Joint Generation of Terrain Geometry and Texture in a Shared Latent Space}} {\sl ICME（审稿中）} \\
+Junyan Zhou, Yunze Han, Haizhou Zhu, Chenhui Li\\
+\vspace*{3mm}
+
+\header{实习经历}
+\textbf{MOSI Intelligence} {\sl 音视频生成} \\
+探索无纹理 3D 模型在视频生成中的引导作用 \\
+基于 Unreal Engine 搭建视频合成与渲染管线，渲染包含相机运动的视频 \\
 \vspace*{3mm}
 
 \header{荣誉奖项}
-\textbf{蓝桥杯全国软件和信息技术专业人才大赛} \hfill 工业和信息化部\\
+\textbf{蓝桥杯全国软件和信息技术专业人才大赛}\\
 上海赛区一等奖 \hfill 2026年4月\\
+\textit{主办单位：工业和信息化部}\\
 \vspace*{3mm}
 
-\textbf{蓝桥杯全国软件和信息技术专业人才大赛} \hfill 工业和信息化部\\
+\textbf{蓝桥杯全国软件和信息技术专业人才大赛}\\
 全国总决赛三等奖 \hfill 2026年6月\\
+\textit{主办单位：工业和信息化部}\\
 \vspace*{3mm}
 
-\textbf{全国大学生数学竞赛} \hfill 中国数学会\\
+\textbf{全国大学生数学竞赛}\\
 上海赛区一等奖 \hfill 2025年12月\\
+\textit{主办单位：中国数学会}\\
 \vspace*{3mm}
 
-\textbf{雅思学术型考试} \hfill IELTS British Council\\
-平均分7.5, 单科成绩依照阅读, 听力, 口语, 写作为9, 8.5, 6.5, 6.5 \hfill 2026年7月
-\vspace*{3mm}
-
-\ 
+\textbf{雅思学术类考试（IELTS Academic）} \hfill British Council（英国文化教育协会）\\
+总分：7.5；阅读：9.0，听力：8.5，口语：6.5，写作：6.5 \hfill 2026年7月\\
 \end{document}
